@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-HZwR4pdP.js","./index--F1-sN9R.js","./definitions-DhhC4SGN.js"])))=>i.map(i=>d[i]);
+import{_ as r}from"./index-B-LYfQ6K.js";import{r as i}from"./index--F1-sN9R.js";import"./definitions-DhhC4SGN.js";const a=i("Haptics",{web:()=>r(()=>import("./web-HZwR4pdP.js"),__vite__mapDeps([0,1,2]),import.meta.url).then(t=>new t.HapticsWeb)});export{a as H};
